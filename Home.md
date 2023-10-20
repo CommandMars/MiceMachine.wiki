@@ -21,5 +21,5 @@ Oh: I’ve written this on Replit (which is a pretty nice editor), but there are
 
 I’m thankful for any kind of feedback!
 
-### Note:
-You may use this project as an inspiration for _your_ project if you want to, but please don’t take any parts of my code. I’ve worked a long time on this and I don’t want it to be copy and pasted somewhere else. Thank you.
+
+[MiceMachine ](https://github.com/CommandMars)© 2023 by [CommandMars ](https://github.com/CommandMars)is licensed under CC BY-NC-SA 4.0
